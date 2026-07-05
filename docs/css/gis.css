@@ -76,7 +76,7 @@ background:#0d1530; color:#e6edf6; cursor:pointer;
 }
 /* Make links inside GIS cards green */
 .container--gis a {
-  color: var(--brand-2);       /* uses your existing green token (#22c55e) */
+  color: var(--brand-2);
   text-decoration: none;
 }
 
